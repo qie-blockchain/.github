@@ -2,6 +2,8 @@
 
 **QIE (pronounced "chie") is a digital trust and economic ecosystem that owns its blockchain infrastructure.** It is an EVM-compatible Layer 1 built on the Cosmos SDK and CometBFT, with chain ID `qie_1990-1` (EVM chain ID 1990).
 
+> **Where the code lives:** the active QIE Blockchain source code, the v7 mainnet node releases, DevStation and the SDKs are published at **[github.com/qieadmin](https://github.com/qieadmin)**. All official public repositories are linked below.
+
 ## Flagship products
 
 | Product | What it does | Link |
